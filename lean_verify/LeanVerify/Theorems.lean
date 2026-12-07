@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms gazelle_speed_dispatcher_reentrancy_blocked
+#print axioms gazelle_speed_dispatcher_underpaid_rejected
+#print axioms gazelle_speed_dispatcher_zero_owner_rejected
+#print axioms gazelle_speed_dispatcher_mint_preserves_cap
+#print axioms gazelle_speed_dispatcher_mint_conserves_supply_diff
+end LeanVerify

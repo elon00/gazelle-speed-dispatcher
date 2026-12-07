@@ -1,12 +1,9 @@
+-- Grounded in gazelle-speed-dispatcher (contracts/QmoosaLaunchpadToken.sol, src/qmoosa_core/agentic_chatbots.py, src/qmoosa_core/conway.py, src/qmoosa_core/multiwallet_qr.py)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
+def gazelle_speed_dispatcherUnitCostWei : Nat := 100000
+def gazelle_speed_dispatcherMaxCap : Nat := 10000
+def gazelle_speed_dispatcherDecimals : Nat := 18
+inductive GazelleSpeedDispatcherErr where
+  | ok | unauthorized | reentrancyDetected | zeroAddress | underpaid | capExceeded
   deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
 end LeanVerify
